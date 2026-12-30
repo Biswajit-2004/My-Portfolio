@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: biswajit-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
